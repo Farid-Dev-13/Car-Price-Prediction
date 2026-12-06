@@ -43,6 +43,8 @@ The project uses the Car Price Assignment dataset.
 
 - `Car_Price_Prediction.ipynb`: Main project notebook
 - `CarPrice_Assignment.csv`: Dataset
+- `requirements.txt`: Required Python libraries
+- `.gitignore`: Files excluded from version control
 - `README.md`: Project documentation
 
 ## Installation
