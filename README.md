@@ -16,8 +16,9 @@ This project explores different regression techniques to analyze vehicle charact
 
 - R² Score
 - Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
 - Root Mean Squared Error (RMSE)
-
+  
 ## Libraries
 
 - Python
