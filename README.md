@@ -52,7 +52,7 @@ The project uses the Car Price Assignment dataset.
 Install the required libraries:
 
 ```bash
-pip install numpy pandas matplotlib seaborn scikit-learn scipy text-to-num
+pip install -r requirements.txt
 ```
 
 Install the custom ML-Tools library:
