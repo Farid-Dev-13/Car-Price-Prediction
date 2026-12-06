@@ -36,7 +36,7 @@ The project uses the Car Price Assignment dataset.
 
 - [Dataset – Kaggle](https://www.kaggle.com/datasets/hellbuoy/car-price-prediction)
 - Number of observations: 205
-- Number of features: 26
+- Number of columns: 26
 - Target variable: `price`
 
 ## Project Structure
