@@ -1,34 +1,64 @@
 # Car Price Prediction
 
-**Author:** Farid Shafi
+This project explores different regression techniques to analyze vehicle characteristics and predict car prices.
 
-**GitHub:** [Farid-Dev-13](https://github.com/Farid-Dev-13)
+## Models
 
-## Project Overview
+- Simple Linear Regression
+- Multiple Linear Regression
+- Polynomial Regression (Degrees 2–5)
+- Power Regression
+- Exponential Regression
+- Logarithmic Regression
+- Sigmoid Regression
 
-The goal of this project is to explore the relationships between vehicle characteristics and car prices and build regression models to predict car prices.
+## Evaluation Metrics
 
-Using the Car Price dataset, I investigate different regression techniques, compare their performance, and analyze their prediction errors.
+- R² Score
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
 
-## Project Objectives
-
-- Explore and understand the dataset.
-- Perform data cleaning and preprocessing.
-- Analyze relationships between vehicle features and prices.
-- Implement different regression models.
-- Evaluate and compare model performance.
-- Interpret prediction results and residuals.
-
-## Dataset
-
-The project uses the **Car Price Assignment** dataset.
-
-- **Source:** [Kaggle – Car Price Prediction](https://www.kaggle.com/datasets/hellbuoy/car-price-prediction)
-- **Number of observations:** 205
-- **Number of features:** 26
-- **Target variable:** `price`
-
-## Technologies and Libraries
+## Libraries
 
 - Python
 - NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- SciPy
+- text-to-num
+- ML-Tools (custom library)
+
+## Dataset
+
+The project uses the Car Price Assignment dataset.
+
+- [Dataset – Kaggle](https://www.kaggle.com/datasets/hellbuoy/car-price-prediction)
+- Number of observations: 205
+- Number of features: 26
+- Target variable: `price`
+
+## Project Structure
+
+- `Car_Price_Prediction.ipynb`: Main project notebook
+- `CarPrice_Assignment.csv`: Dataset
+- `README.md`: Project documentation
+
+## Installation
+
+Install the required libraries:
+
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn scipy text-to-num
+```
+
+Install the custom ML-Tools library:
+
+```bash
+pip install git+https://github.com/Farid-Dev-13/ML-Tools.git
+```
+
+## Note
+
+This project is an educational exercise. The models are evaluated using a single train-test split, so their results should not be interpreted as a guarantee of real-world prediction accuracy.
